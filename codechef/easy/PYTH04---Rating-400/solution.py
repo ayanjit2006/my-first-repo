@@ -1,1 +1,3 @@
-print("I love Python")
+# Solution as follows
+
+print(21 + 40)
