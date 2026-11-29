@@ -18,7 +18,7 @@ not(a < b)
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T05:33:06.054Z  
+**Submitted:** 2026-11-29T05:33:09.147Z  
 
 ```cpp
 # solution as follows
