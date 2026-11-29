@@ -1,22 +1,23 @@
 #include <iostream>
-
 using namespace std;
 
 int main() {
-    string name1, name2;
-    cin >> name1 >> name2;
-    
-    int percent1, percent2;
-    cin >> percent1 >> percent2;
-    
-    if (percent1 > percent2) {
-        cout << name1 << "\n";
+    float side1, side2, side3;
+
+    cin >> side1 >> side2 >> side3;
+
+    // Check if the triangle is equilateral
+    if (side1 == side2 && side2 == side3) {
+        cout << "Equilateral" << endl;
     }
-    else if (percent2 > percent1) {
-        cout << name2 << "\n";
+    // Check if the triangle is isosceles
+    else if (side1 == side2 || side2 == side3 || side1 == side3) {
+        cout << "Isosceles" << endl;
     }
+    // If none of the above conditions are met, the triangle is scalene
     else {
-        cout << "equal" << "\n";
+        cout << "Scalene" << endl;
     }
 
+    return 0;
 }
