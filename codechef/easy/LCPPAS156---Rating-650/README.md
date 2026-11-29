@@ -29,7 +29,7 @@ Amit
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T02:29:32.720Z  
+**Submitted:** 2026-11-29T02:31:54.794Z  
 
 ```c_cpp
 #include <iostream>
