@@ -21,7 +21,7 @@ print(a)
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T05:28:17.992Z  
+**Submitted:** 2026-11-29T05:28:21.198Z  
 
 ```cpp
 # Solution as follows
