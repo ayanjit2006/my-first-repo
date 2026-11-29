@@ -4,16 +4,20 @@
 
 ## Problem
 
-_Description not available._
+### MCQ on printing sum
+
+Which lines of code will output the sum of 7 and 19?
+
+ **Hint: There are two correct answers.**
 
 ## Solution
 
-**Language:** default  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T02:56:46.115Z  
+**Submitted:** 2026-11-29T02:57:03.307Z  
 
-```default
+```cpp
 # Solution as follows
 
 print(21 + 40)
