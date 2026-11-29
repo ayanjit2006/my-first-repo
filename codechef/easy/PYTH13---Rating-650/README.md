@@ -46,7 +46,7 @@ print(82, 2, " ", 3)
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T03:02:13.438Z  
+**Submitted:** 2026-11-29T03:03:04.445Z  
 
 ```cpp
 # Solution as follows
