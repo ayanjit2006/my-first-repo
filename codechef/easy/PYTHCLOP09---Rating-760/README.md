@@ -13,7 +13,7 @@ Which of the following expressions evaluates to `False`?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T05:33:43.675Z  
+**Submitted:** 2026-11-29T05:33:48.023Z  
 
 ```cpp
 # solution as follows
