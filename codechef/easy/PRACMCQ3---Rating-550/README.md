@@ -18,7 +18,7 @@ If Chef parks her car for $H$ hours, what is the total parking charges that she 
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T02:00:22.177Z  
+**Submitted:** 2026-11-29T02:01:24.401Z  
 
 ```cpp
 #include <bits/stdc++.h>
