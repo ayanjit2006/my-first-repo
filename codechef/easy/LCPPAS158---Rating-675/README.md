@@ -25,7 +25,7 @@ Leap year
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T02:41:54.855Z  
+**Submitted:** 2026-11-30T02:42:02.731Z  
 
 ```c_cpp
 #include <iostream>
