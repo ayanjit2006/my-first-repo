@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+	int n;
+	cin>>n;
+	if(n==2 || n==3 || n==5 || n==7){
+	    cout << "prime number\n";
+	}
+	else{
+	    cout << "non-prime number\n";
+	}
+
+}
