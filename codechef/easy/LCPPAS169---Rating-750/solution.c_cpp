@@ -1,20 +1,34 @@
 #include <iostream>
 using namespace std;
+
 int main() {
-    int choice;
-    cin >> choice; // use correct operator (>>) with cin 
-    switch(choice) { //fix incorrect braces/paranthesis 
+    int day;
+    cin >> day;
+    
+    switch (day) {
         case 1:
-            cout << "Option 1 selected";
+            cout << "Monday" << endl;
             break;
         case 2:
-            cout << "Option 2 selected";
-            break;  // add missing break statement
+            cout << "Tuesday" << endl;
+            break;
         case 3:
-            cout << "Option 3 selected";
+            cout << "Wednesday" << endl;
+            break;
+        case 4:
+            cout << "Thursday" << endl;
+            break;
+        case 5:
+            cout << "Friday" << endl;
+            break;
+        case 6:
+            cout << "Saturday" << endl;
+            break;
+        case 7:
+            cout << "Sunday" << endl;
             break;
         default:
-            cout << "Invalid choice";
+            cout << "Invalid input" << endl;
     }
 
     return 0;
