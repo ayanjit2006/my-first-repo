@@ -37,7 +37,7 @@ prime number
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T02:37:48.863Z  
+**Submitted:** 2026-11-30T02:39:33.468Z  
 
 ```c_cpp
 #include <iostream>
