@@ -13,7 +13,7 @@ Alice has scored $X$ marks in her test and Bob has scored $Y$ marks in the same 
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T03:58:19.255Z  
+**Submitted:** 2026-11-30T03:58:13.694Z  
 
 ```cpp
 #include <iostream>
