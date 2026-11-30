@@ -37,7 +37,7 @@ true
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T03:45:25.629Z  
+**Submitted:** 2026-11-30T03:45:52.474Z  
 
 ```c_cpp
 #include <iostream>
