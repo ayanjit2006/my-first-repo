@@ -19,5 +19,5 @@ int main() {
 	    }
 	    maxi = max(maxi, cnt);
 	}
-	cout<<maxi<<"\n";
+	cout<<maxi<<endl;
 }
