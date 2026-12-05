@@ -13,7 +13,7 @@ Somu went to the gym today. He decided to do $X$ sets of squats. Each set consis
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T03:21:26.098Z  
+**Submitted:** 2026-12-05T03:21:28.550Z  
 
 ```cpp
 #include <iostream>
