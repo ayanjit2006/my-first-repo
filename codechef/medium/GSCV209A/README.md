@@ -61,7 +61,7 @@ Since the count of test cases is 5 -> we accept 5 inputs and print 5 outputs
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-22T03:09:59.423Z  
+**Submitted:** 2026-12-05T03:57:05.494Z  
 
 ```c_cpp
 // Solution as follows
