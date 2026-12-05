@@ -45,7 +45,7 @@ Since the count of test cases is 3 -> we accept 3 inputs and print 3 outputs
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-22T03:10:19.979Z  
+**Submitted:** 2026-12-05T03:58:53.639Z  
 
 ```c_cpp
 // Solution as follows
