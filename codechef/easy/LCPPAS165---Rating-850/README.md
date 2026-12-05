@@ -36,7 +36,7 @@ The prime numbers in the range [$2$, $11$] are: $2$, $3$, $5$, $7$ and $11$
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T03:31:06.275Z  
+**Submitted:** 2026-12-05T03:31:25.751Z  
 
 ```c_cpp
 #include <iostream>
