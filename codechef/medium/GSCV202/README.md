@@ -22,7 +22,7 @@ Click on  **Submit**  in the IDE to proceed.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T03:46:24.636Z  
+**Submitted:** 2026-12-05T03:47:39.323Z  
 
 ```c_cpp
 //Click 'Submit' to view the result
