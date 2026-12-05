@@ -35,7 +35,7 @@ What will be the output?
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T03:35:53.409Z  
+**Submitted:** 2026-12-05T03:35:58.029Z  
 
 ```cpp
 #include <iostream>
