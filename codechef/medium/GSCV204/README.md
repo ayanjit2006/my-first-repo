@@ -4,14 +4,27 @@
 
 ## Problem
 
-_Description not available._
+### How to print output
+
+Cool - so you learnt how to accept integer inputs.
+
+Now let's look at how to convert input into output and display the same.
+
+Most algorithmic programming problems will need you to generate the following types of output
+
+- Integers or Floats
+- Strings
+- An array of integers or strings
+
+Go ahead and try in the IDE.
+Click on  **Submit**  to proceed.
 
 ## Solution
 
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T03:53:47.566Z  
+**Submitted:** 2026-12-05T03:55:21.053Z  
 
 ```c_cpp
 // Solution as follows
@@ -21,11 +34,14 @@ using namespace std;
 
 int main()
 {
-    string A, B, C, D, E, F, G, H, I;
-    cin >> A >> B;
-    cin >> C >> D >> E;
-    cin >> F >> G >> H >> I;
-    cout << A << " " << B << " " << C << " " << D << " " << E << " " << F << " " << G << " " << H << " " << I;
+    int a = 5;
+    cout << a << endl;
+
+    string b = "abcde";
+    cout << b << endl;
+
+    int array[] = {1, 2, 3};
+    cout << array[0] << " " << array[1] << " " << array[2];
     return 0;
 }
 ```
