@@ -57,7 +57,7 @@ The number 92727 has 5 digits, so each digit was raised to the power of 5 before
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T03:32:32.152Z  
+**Submitted:** 2026-12-05T03:33:27.377Z  
 
 ```c_cpp
 #include <iostream>
