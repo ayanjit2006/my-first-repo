@@ -1,33 +1,35 @@
 #include <iostream>
+#include <cmath>
 using namespace std;
 
-int main() {
-    int L, R;
-    cin >> L >> R;
-
-    // Loop through every number from L to R
-    for (int i = L; i <= R; i++) {
-        // Numbers less than 2 are not prime
-        if (i < 2) {
-            continue;
-        }
-
-        bool isPrime = true;
-
-        // Check if 'i' is divisible by any number from 2 to i-1
-        for (int j = 2; j < i; j++) {
-            if (i % j == 0) {
-                isPrime = false;
-                break; // Not a prime, no need to check further
-            }
-        }
-
-        // If it is prime, print it
-        if (isPrime) {
-            cout << i << " ";
-        }
+int countDigits(int n) {
+    int count = 0;
+    while (n > 0) {
+        count++;
+        n /= 10;
     }
-    
-    cout << endl;
+    return count;
+}
+
+// Function to check if a num is Armstrong: print YES or NO
+void isArmstrongNumber(int num) {
+    int n = num, sum = 0;
+    int digits = countDigits(num);
+    while (n > 0) {
+        int d = n % 10;
+        sum += std::pow(d, digits);
+        n /= 10;
+    }
+    if (sum == num)
+        cout << "YES";
+    else
+        cout << "NO";
+}
+
+int main() {
+    int n;
+    std::cin >> n;
+
+    isArmstrongNumber(n);
     return 0;
 }
