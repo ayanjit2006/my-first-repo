@@ -63,7 +63,7 @@ Output 3: 1 23 456 789 101112
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-22T03:10:38.595Z  
+**Submitted:** 2026-12-05T04:01:48.147Z  
 
 ```c_cpp
 // Solution as follows
