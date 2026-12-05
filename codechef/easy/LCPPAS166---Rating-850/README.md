@@ -57,50 +57,45 @@ The number 92727 has 5 digits, so each digit was raised to the power of 5 before
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T03:33:49.962Z  
+**Submitted:** 2026-12-05T03:33:03.741Z  
 
 ```c_cpp
 #include <iostream>
 #include <cmath>
 using namespace std;
 
+int countDigits(int n) {
+    int count = 0;
+    while (n > 0) {
+        count++;
+        n /= 10;
+    }
+    return count;
+}
+
+// Function to check if a num is Armstrong: print YES or NO
+void isArmstrongNumber(int num) {
+    int n = num, sum = 0;
+    int digits = countDigits(num);
+    while (n > 0) {
+        int d = n % 10;
+        sum += std::pow(d, digits);
+        n /= 10;
+    }
+    if (sum == num)
+        cout << "YES";
+    else
+        cout << "NO";
+}
+
 int main() {
-    int N;
-    cin >> N;
-    
-    int original = N;
-    int temp = N;
-    int digits = 0;
-    
-    // Count the number of digits
-    if (N == 0) {
-        digits = 1;
-    } else {
-        while (temp > 0) {
-            digits++;
-            temp /= 10;
-        }
-    }
-    
-    int sum = 0;
-    temp = N;
-    
-    // Calculate the sum of digits raised to the power of 'digits'
-    while (temp > 0) {
-        int last_digit = temp % 10;
-        sum += round(pow(last_digit, digits)); // round() avoids floating-point precision issues with pow()
-        temp /= 10;
-    }
-    
-    // Check if the sum equals the original number
-    if (sum == original) {
-        cout << "YES" << endl;
-    } else {
-        cout << "NO" << endl;
-    }
-    
+    int n;
+    std::cin >> n;
+
+    isArmstrongNumber(n);
     return 0;
 }
+
 ```
 
 ---
