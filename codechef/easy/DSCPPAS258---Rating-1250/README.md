@@ -26,12 +26,12 @@ int main() {
 
 ## Solution
 
-**Language:** c_cpp  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T03:35:28.612Z  
+**Submitted:** 2026-12-05T03:35:40.872Z  
 
-```c_cpp
+```cpp
 #include <iostream>
 using namespace std;
 
