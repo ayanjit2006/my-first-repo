@@ -19,7 +19,7 @@ print(s[8:3:-2])
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T04:27:51.469Z  
+**Submitted:** 2026-12-05T04:27:56.321Z  
 
 ```cpp
 text = "Playground"
