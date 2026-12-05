@@ -4,42 +4,14 @@
 
 ## Problem
 
-### Test cases with multiple types of input
-
-Listen
-
-In the previous problem, each `testcase` had 2 lines of input - each consisting of integers.
-`Test cases` can also contain a combination of `integers` and `strings`.
-
-### Task
-
-Let's write a program in the IDE which performs the following
-
-- The 1st line of input contains t - the count of testcases Each testcase consists of the following 2 lines of input The 1st line of the testcase contains 2 integers - accept them as variables A and B The 2nd line of the testcase contains 1 string - accept it as a variable S
-- For each test case, output on one line the 2 integers followed by the string
-### Sample 1:
-Input
-Output
-
-```
-2
-4 6
-qwerty
-93 123
-Q1W2E3 
-```
-
-```
-4 6 qwerty
-93 123 Q1W2E3
-```
+_Description not available._
 
 ## Solution
 
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-22T03:11:17.812Z  
+**Submitted:** 2026-12-05T04:01:52.503Z  
 
 ```c_cpp
 // Solution as follows
@@ -55,14 +27,13 @@ int main()
     //Run a loop to accept 't' inputs
     while (t--)
     {
-        int A, B;
-        string S;
+        int A, B, C, D, E;
         //accept 2 integers on the 1st line of each test case
         cin >> A >> B;
-        //accept 1 string on the 2nd line of each test case
-        cin >> S;
+        //accept 3 integers on the 1st line of each test case
+        cin >> C >> D >> E;
         //output the 5 integers on a single line for each test case 
-        cout << A << " " << B << " " << S << endl;
+        cout << A << " " << B << " " << C << " " << D << " " << E << endl;
     }
 }
 ```
