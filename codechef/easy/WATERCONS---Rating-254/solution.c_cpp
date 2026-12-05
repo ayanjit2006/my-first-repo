@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int T;
+    cin >> T;
+    
+    while (T--) {
+        int X;
+        cin >> X;
+        
+        // Using the ternary operator for a concise if-else check
+        cout << (X >= 2000 ? "YES\n" : "NO\n");
+    }
+    
+    return 0;
+}
