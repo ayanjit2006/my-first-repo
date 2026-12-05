@@ -60,7 +60,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-22T03:12:06.588Z  
+**Submitted:** 2026-12-05T04:05:33.187Z  
 
 ```c_cpp
 // Change the 'custom inputs' below and click 'run'
