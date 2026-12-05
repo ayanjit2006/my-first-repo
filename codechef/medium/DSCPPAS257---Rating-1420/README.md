@@ -32,12 +32,12 @@ What will be the output?
 
 ## Solution
 
-**Language:** C++  
+**Language:** default  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T03:35:58.029Z  
+**Submitted:** 2026-12-05T03:35:48.623Z  
 
-```cpp
+```default
 #include <iostream>
 using namespace std;
 
