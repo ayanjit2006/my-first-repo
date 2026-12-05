@@ -34,7 +34,7 @@ cdcd
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T11:42:31.122Z  
+**Submitted:** 2026-12-05T11:44:16.071Z  
 
 ```c_cpp
 // Solution as follows
