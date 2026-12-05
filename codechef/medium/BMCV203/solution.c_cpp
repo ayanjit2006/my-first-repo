@@ -9,15 +9,15 @@ int main()
     cin >> t;
     while (t--)
     {
-        int A, B, D, Q;
-        //Accept 2 integers as inputs
+        double A, B, X;
         cin >> A >> B;
-        //Difference of inputs
-        D = A - B;
-        //Division of inputs. 
-        Q = A / B;
-        //Print the desired output for each test case
-        cout << D << " " << Q << endl;
+        //Division of A by B - float / decimal result
+        X = A / B;
+        int C, D, Y;
+        C = A;
+        D = B;
+        //Division of A by B - integer result
+        Y = C / D;
+        cout << X << " " << Y << endl;
     }
-    return 0;
 }
