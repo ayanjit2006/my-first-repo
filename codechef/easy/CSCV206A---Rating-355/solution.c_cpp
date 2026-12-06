@@ -1,0 +1,23 @@
+// Solution as follows
+#include <bits/stdc++.h>
+
+using namespace std;
+int main()
+{
+    //Note the below commented lines, there is no 't' in this problem
+    //int t;
+    //cin>>t;
+    int X, A, B;
+    //Accept 2 integers inputs.
+    cin >> X >> A >> B;
+    //We need to buy at least 1 kg of apples and 1 kg of oranges 
+    if (X >= A + B)
+    {
+        cout << "Yes" << endl;
+    }
+    else
+    {
+        cout << "No" << endl;
+    }
+    return 0;
+}
