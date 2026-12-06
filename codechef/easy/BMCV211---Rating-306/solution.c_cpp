@@ -1,0 +1,18 @@
+// Solution as follows
+#include <bits/stdc++.h>
+
+using namespace std;
+int main()
+{
+    int t;
+    cin >> t;
+    while (t--)
+    {
+        int X, Y, Z;
+        cin >> X >> Y >> Z;
+        int Total_Credits = 4 * X + 2 * Y + 0 * Z;
+        //Even spelling mistakes in variables matter!
+        cout << Total_Credits << endl;
+    }
+    return 0;
+}
