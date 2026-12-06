@@ -1,0 +1,20 @@
+// Solution as follows
+#include <bits/stdc++.h>
+
+using namespace std;
+int main()
+{
+    int X, Y;
+    //Accept 2 integers inputs.
+    cin >> X >> Y;
+    //Primary condition 1 as per the problem statement 
+    if (X >= 2 * Y)
+    {
+        cout << "Yes" << endl;
+    }
+    else
+    {
+        cout << "No" << endl;
+    }
+    return 0;
+}
