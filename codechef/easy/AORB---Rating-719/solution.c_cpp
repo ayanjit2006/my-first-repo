@@ -1,0 +1,26 @@
+#include <iostream>
+
+using namespace std;
+
+void solve() {
+    long long n, x;
+    cin >> n >> x;
+    
+    // Remaining amount is 2^(x - n)
+    long long savings = 1LL << (x - n);
+    cout << savings << "\n";
+}
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int t;
+    cin >> t;
+    while (t--) {
+        solve();
+    }
+    
+    return 0;
+}
