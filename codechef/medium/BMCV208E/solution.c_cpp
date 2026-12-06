@@ -1,4 +1,4 @@
-//Solution as follows
+// Solution as follows
 #include <bits/stdc++.h>
 
 using namespace std;
@@ -9,12 +9,11 @@ int main() {
     cin >> t;
     while (t--)
     {
-        int N, A;
-        cin >> N >> A;
-        int chef_chocolates = A;
-        int chefina_chocolates = N - A;
-        int diff = abs(chefina_chocolates - chef_chocolates);
-        cout << diff << endl;
+        int N;
+        cin >> N;
+        int total_games = N / 30;
+        int remaining_time = N % 30;
+        cout << total_games << " " << remaining_time << endl;
     }
     return 0;
 }
