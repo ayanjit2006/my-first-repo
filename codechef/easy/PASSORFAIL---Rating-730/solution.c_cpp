@@ -1,29 +1,7 @@
-#include <iostream>
-
+#include <bits/stdc++.h>
 using namespace std;
 
-void solve() {
-    float A, B, X, Y;
-    cin >> A >> B >> X >> Y;
-    
-    // Calculate time taken for both
-    float timeChef = A / X;
-    float timeChefina = B / Y;
-    
-    if (timeChef < timeChefina) {
-        cout << "Chef\n";
-    } else if (timeChefina < timeChef) {
-        cout << "Chefina\n";
-    } else {
-        cout << "Both\n";
-    }
-}
-
 int main() {
-    int T;
-    cin >> T;
-    while (T--) {
-        solve();
-    }
-    return 0;
+	// your code goes here
+
 }
