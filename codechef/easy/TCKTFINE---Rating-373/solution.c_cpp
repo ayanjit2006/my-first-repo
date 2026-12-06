@@ -1,0 +1,22 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+
+    int t;
+    cin >> t;
+    while (t--) {
+        int x, p, q;
+        cin >> x >> p >> q;
+        
+        // Calculate the total fine: (passengers without tickets) * fine per ticket
+        int total_fine = (p - q) * x;
+        cout << total_fine << "\n";
+    }
+
+    return 0;
+}
