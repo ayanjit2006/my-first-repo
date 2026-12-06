@@ -58,7 +58,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T03:57:12.125Z  
+**Submitted:** 2026-12-06T03:57:22.839Z  
 
 ```c_cpp
 // Solution as follows
@@ -67,31 +67,25 @@ Output
 using namespace std;
 int main()
 {
-    int X = 30;
-    if (X % 3 == 0)
+    int t;
+    cin >> t;
+    while (t--)
     {
-        cout << "Number of questions incorrctly solved is 0" << endl;
-    }
-    else if ((X + 1) % 3 == 0)
-    {
-        cout << "Number of questions incorrctly solved is 1" << endl;
-    }
-    else
-    {
-        cout << "Number of questions incorrctly solved is 2" << endl;
-    }
-    X = 34;
-    if (X % 3 == 0)
-    {
-        cout << "Number of questions incorrctly solved is 0" << endl;
-    }
-    else if ((X + 1) % 3 == 0)
-    {
-        cout << "Number of questions incorrctly solved is 1" << endl;
-    }
-    else
-    {
-        cout << "Number of questions incorrctly solved is 2" << endl;
+        int X;
+        cin >> X;
+        // Borrow the template from the sub-component, replace the relevant output
+        if (X % 3 == 0)
+        {
+            cout << 0 << endl;
+        }
+        else if ((X + 1) % 3 == 0)
+        {
+            cout << 1 << endl;
+        }
+        else
+        {
+            cout << 2 << endl;
+        }
     }
     return 0;
 }
