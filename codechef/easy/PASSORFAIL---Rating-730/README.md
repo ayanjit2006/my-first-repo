@@ -58,38 +58,17 @@ FAIL
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T04:21:26.932Z  
+**Submitted:** 2026-12-06T04:20:19.008Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-    // Fast I/O
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
+	// your code goes here
 
-    int t;
-    cin >> t;
-    while (t--) {
-        int n, x, p;
-        cin >> n >> x >> p;
-
-        // Calculate total marks:
-        // x correct answers give 3 * x marks
-        // (n - x) incorrect answers give -(n - x) marks
-        int total_marks = 3 * x - (n - x);
-
-        // Check if Chef passed or failed
-        if (total_marks >= p) {
-            cout << "PASS\n";
-        } else {
-            cout << "FAIL\n";
-        }
-    }
-
-    return 0;
 }
+
 ```
 
 ---
