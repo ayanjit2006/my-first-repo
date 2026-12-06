@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int t;
+    cin >> t;
+    
+    while (t--) {
+        int x, y;
+        cin >> x >> y;
+        
+        int cost_disposable = x * 100;
+        int cost_cloth = y * 10;
+        
+        if (cost_disposable < cost_cloth) {
+            cout << "DISPOSABLE\n";
+        } else {
+            cout << "CLOTH\n";
+        }
+    }
+    
+    return 0;
+}
