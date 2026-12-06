@@ -1,0 +1,53 @@
+# LBCV203A - Rating 591
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-green)
+
+## Problem
+
+_Description not available._
+
+## Solution
+
+**Language:** c_cpp  
+**Runtime:** N/A  
+**Memory:** N/A  
+**Submitted:** 2026-12-06T03:56:35.257Z  
+
+```c_cpp
+//Solution as follows
+#include <bits/stdc++.h>
+
+using namespace std;
+int main()
+{
+    int t;
+    cin >> t;
+    while (t--)
+    {
+        int X, Y, Z;
+        cin >> X >> Y >> Z;
+        //Borrow the template from our sub-component
+        if ((Z % X == 0) && (Z % Y == 0))
+        {
+            cout << "ANY" << endl;
+        }
+        else if (Z % X == 0)
+        {
+            cout << "CHICKEN" << endl;
+        }
+        else if (Z % Y == 0)
+        {
+            cout << "DUCK" << endl;
+        }
+        else
+        {
+            cout << "NONE" << endl;
+        }
+    }
+    return 0;
+}
+```
+
+---
+
+[View on CodeChef](https://www.codechef.com/problems/LBCV203A)
