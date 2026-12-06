@@ -1,0 +1,26 @@
+#include <iostream>
+
+using namespace std;
+
+void solve() {
+    int x, y;
+    cin >> x >> y;
+    
+    // Total moves = (number of Y-step moves) + (remaining 1-step moves)
+    int ans = (x / y) + (x % y);
+    cout << ans << "\n";
+}
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int t;
+    cin >> t;
+    while (t--) {
+        solve();
+    }
+    
+    return 0;
+}
