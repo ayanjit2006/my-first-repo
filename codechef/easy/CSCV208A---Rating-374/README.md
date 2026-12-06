@@ -47,7 +47,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T03:19:32.748Z  
+**Submitted:** 2026-12-06T03:19:55.298Z  
 
 ```c_cpp
 // Solution as follows
