@@ -1,0 +1,31 @@
+// Solution as follows
+#include <bits/stdc++.h>
+
+using namespace std;
+int main()
+{
+    int t;
+    cin >> t;
+    while (t--)
+    {
+        int X1, Y1, X2, Y2;
+        //Accept 4 integers inputs.
+        cin >> X1 >> Y1 >> X2 >> Y2;
+        //Cost of option 1 as per the problem statement
+        int Cost_option1 = X1 + Y1;
+        //Cost of option 2 as per the problem statement
+        int Cost_option2 = X2 + Y2;
+        if (Cost_option1 < Cost_option2)
+        {
+            //We need to print the cheaper option
+            cout << Cost_option1 << endl;
+        }
+        else
+        {
+            //This condition will handle the case if Cost_option2 is cheaper
+            //This condition will also handle the case if both options cost the same
+            cout << Cost_option2 << endl;
+        }
+    }
+    return 0;
+}
