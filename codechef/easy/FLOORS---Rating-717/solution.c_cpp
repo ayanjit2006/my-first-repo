@@ -1,0 +1,30 @@
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+void solve() {
+    int X, Y;
+    cin >> X >> Y;
+    
+    // Calculate the floor numbers (0-indexed effectively)
+    int chef_floor = (X - 1) / 10;
+    int chefina_floor = (Y - 1) / 10;
+    
+    // Output the absolute difference between the floors
+    cout << abs(chef_floor - chefina_floor) << "\n";
+}
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int T;
+    cin >> T;
+    while (T--) {
+        solve();
+    }
+    
+    return 0;
+}
