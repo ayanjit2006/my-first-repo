@@ -1,0 +1,33 @@
+#include <iostream>
+
+using namespace std;
+
+void solve() {
+    int w, x, y, z;
+    cin >> w >> x >> y >> z;
+    
+    // Check individual weights
+    if (w == x || w == y || w == z ||
+        // Check sum of two weights
+        w == (x + y) || w == (y + z) || w == (x + z) ||
+        // Check sum of all three weights
+        w == (x + y + z)) {
+        cout << "YES\n";
+    } else {
+        cout << "NO\n";
+    }
+}
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int t;
+    cin >> t;
+    while (t--) {
+        solve();
+    }
+    
+    return 0;
+}
