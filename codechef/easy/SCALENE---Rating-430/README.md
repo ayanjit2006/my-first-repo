@@ -60,32 +60,22 @@ YES
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T03:26:50.289Z  
+**Submitted:** 2026-12-07T12:55:15.859Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-    // Fast I/O
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
-    
     int t;
-    cin >> t;
-    while(t--) {
-        int a, b, c;
-        cin >> a >> b >> c;
-        
-        // Check if all sides are distinct
-        if (a != b && b != c && a != c) {
-            cout << "YES\n";
-        } else {
-            cout << "NO\n";
-        }
+    cin>>t;
+    while(t--){
+        int a,b,c;
+        cin>>a>>b>>c;
+        cout << (a < b && b < c ? "Yes" : "No") << endl;
     }
-    return 0;
 }
+
 ```
 
 ---
