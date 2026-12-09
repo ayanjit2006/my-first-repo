@@ -51,7 +51,7 @@ The number is negative
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T02:36:47.739Z  
+**Submitted:** 2026-12-09T02:36:58.036Z  
 
 ```py
 number = int(input())
