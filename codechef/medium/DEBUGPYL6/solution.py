@@ -1,5 +1,7 @@
-n = 28
-if n%2==0 :
-  print("Even")
-else :
-    print("Odd")
+# add if statement for b = 0 and else for b != 0
+
+a, b = map(int, input().split())
+if b==0:
+  print("infinity")
+else:
+  print(a // b)
