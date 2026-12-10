@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+
+    int t;
+    cin >> t;
+    while (t--) {
+        int x;
+        cin >> x;
+        // If he starts at 7 pm or earlier, he can finish by 10 pm
+        if (x <= 7) {
+            cout << "Yes\n";
+        } else {
+            cout << "No\n";
+        }
+    }
+    return 0;
+}
