@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+
+    int t;
+    cin >> t;
+    while (t--) {
+        int n;
+        cin >> n;
+        // 1 kg of pulp makes 1000 pages, and 1 notebook has 100 pages.
+        // Therefore, 1 kg of pulp makes 1000 / 100 = 10 notebooks.
+        // For N kg of pulp, the total number of notebooks is N * 10.
+        cout << n * 10 << "\n";
+    }
+    return 0;
+}
