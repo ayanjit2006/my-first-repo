@@ -1,0 +1,33 @@
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+void solve() {
+    int N, X;
+    cin >> N >> X;
+    
+    // If Chef already has enough candies, he needs 0 packets
+    if (N <= X) {
+        cout << 0 << "\n";
+    } else {
+        // Calculate remaining candies needed
+        int required = N - X;
+        // Each packet contains 4 candies. We use ceil division: (required + 3) / 4
+        int packets = (required + 3) / 4;
+        cout << packets << "\n";
+    }
+}
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int T;
+    cin >> T;
+    while (T--) {
+        solve();
+    }
+    return 0;
+}
