@@ -1,0 +1,26 @@
+#include <iostream>
+
+using namespace std;
+
+void solve() {
+    long long n;
+    cin >> n;
+    // Total income = 50 * n
+    // Total expenses = 20% + 20% + 30% = 70% of income
+    // Profit = 30% of income = 0.30 * 50 * n = 15 * n
+    cout << 15 * n << "\n";
+}
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int t;
+    cin >> t;
+    while (t--) {
+        solve();
+    }
+    
+    return 0;
+}
