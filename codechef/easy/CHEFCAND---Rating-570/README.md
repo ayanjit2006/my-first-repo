@@ -56,7 +56,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T02:45:07.630Z  
+**Submitted:** 2026-12-13T11:03:21.358Z  
 
 ```c_cpp
 #include <iostream>
