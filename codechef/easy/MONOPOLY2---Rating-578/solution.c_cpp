@@ -1,0 +1,28 @@
+#include <iostream>
+#include <algorithm>
+
+using namespace std;
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int t;
+    cin >> t;
+    while (t--) {
+        int p, q, r, s;
+        cin >> p >> q >> r >> s;
+        
+        int max_profit = max({p, q, r, s});
+        int total_profit = p + q + r + s;
+        
+        if (2 * max_profit > total_profit) {
+            cout << "YES\n";
+        } else {
+            cout << "NO\n";
+        }
+    }
+    
+    return 0;
+}
