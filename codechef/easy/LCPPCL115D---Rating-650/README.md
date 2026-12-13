@@ -4,54 +4,40 @@
 
 ## Problem
 
-### Print powers of 2
+### Odd numbers
 
 Listen
 
 ### Task
 
-You have to print powers of $2$ from $2$ to $128$ in separate lines using a while loop:
+Write a program to print odd numbers between $10$ to $20$ on separate lines:
 
-- When using a loop you have to think about three things initialization, condition and update statement.
-- So think about what we initialize the variable with? i.e., Where does the sequence start form?
-- Think about what the condition will be? i.e., Till where is the sequence going?
-- Also think about how the variable will be updating after every iteration. How the terms in the sequence are changing?
-### Expected Output
+- Think of where the loop should start from, declare a variable a and initialise it to that value.
+- Use the while syntax to create a loop, Think of what condition would stop the loop when the iterator reaches its end. Think of how to adjust the value of the iterator within each iteration. Would it be incremented or decremented? By what value should it be incremented or decremented?
+#### Expected output:
 
 ```
-2
-4
-8
-16
-32
-64
-128
+11
+13
+15
+17
+19
 
 ```
 
 ## Solution
 
-**Language:** c_cpp  
+**Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-30T05:37:23.206Z  
+**Submitted:** 2026-12-13T05:57:14.587Z  
 
-```c_cpp
-#include <bits/stdc++.h>
-using namespace std;
+```py
+a = 11
 
-int main() {
-    int n = 128;
-    //Initialization: set i to the starting value
-    int i = 2;
-    //Condition: keep repeating till less than equal to n
-    while (i <= n) {
-        //Output i(current number)
-        cout << i << endl;
-        // Update Statement: At each iteration multiply i(current number) by 2
-        i *= 2;
-    }
-}
+while a<20:
+    print(a)
+    a = a + 2
 ```
 
 ---
