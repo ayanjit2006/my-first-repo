@@ -40,24 +40,17 @@ You have to print numbers from 5 to 20 in separate lines using a while loop.
 
 ## Solution
 
-**Language:** c_cpp  
+**Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-30T05:33:43.602Z  
+**Submitted:** 2026-12-13T05:56:45.479Z  
 
-```c_cpp
-#include <bits/stdc++.h>
-using namespace std;
+```py
+i = 5
 
-int main() {
-    int i = 5; 
-    
-    while(i<=20){
-        cout << i << endl;
-        i = i+1;
-    }
-}
-
+while i <= 20:
+    print(i)
+    i = i+1
 ```
 
 ---
