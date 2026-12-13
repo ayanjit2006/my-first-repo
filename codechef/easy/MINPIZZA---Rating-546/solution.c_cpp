@@ -1,0 +1,24 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    // Fast I/O
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    
+    int t;
+    cin >> t;
+    while (t--) {
+        int n, x;
+        cin >> n >> x;
+        
+        // Total slices required is n * x.
+        // Using ceiling division for 4 slices per pizza: (n * x + 3) / 4
+        int pizzas = (n * x + 3) / 4;
+        
+        cout << pizzas << "\n";
+    }
+    
+    return 0;
+}
