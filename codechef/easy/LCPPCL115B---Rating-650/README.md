@@ -35,24 +35,17 @@ Write a program to print numbers from $10$ to $0$ on separate lines:
 
 ## Solution
 
-**Language:** c_cpp  
+**Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-30T05:34:48.021Z  
+**Submitted:** 2026-12-13T05:56:58.856Z  
 
-```c_cpp
-#include <bits/stdc++.h>
+```py
+a = 10
 
-using namespace std;
-
-int main() {
-    // Solution as follows
-    int i = 10;
-    while (i >= 0) {
-        cout << i << endl;
-        i--;
-    }
-}
+while a >=0:
+    print(a)
+    a = a - 1
 ```
 
 ---
