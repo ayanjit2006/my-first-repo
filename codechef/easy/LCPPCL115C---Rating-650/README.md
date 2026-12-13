@@ -27,22 +27,17 @@ Write a program to print odd numbers between $10$ to $20$ on separate lines:
 
 ## Solution
 
-**Language:** c_cpp  
+**Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-30T05:35:32.433Z  
+**Submitted:** 2026-12-13T05:57:10.409Z  
 
-```c_cpp
-#include <bits/stdc++.h>
-using namespace std;
+```py
+a = 11
 
-int main() {
-    int i = 11;
-    while (i < 20) {
-        cout << i << endl;
-        i += 2;
-    }
-}
+while a<20:
+    print(a)
+    a = a + 2
 ```
 
 ---
