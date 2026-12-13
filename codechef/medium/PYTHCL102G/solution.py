@@ -1,4 +1,4 @@
 # Solution as follows
 
-fruits = input().split()
-print(fruits)
+numbers = list(map(int, input().split()))
+print(numbers[::-1])
