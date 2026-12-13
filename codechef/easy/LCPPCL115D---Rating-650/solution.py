@@ -1,5 +1,6 @@
-a = 11
+n = 128
+i = 2
 
-while a<20:
-    print(a)
-    a = a + 2
+while i <= n:
+    print(i)
+    i = i*2
