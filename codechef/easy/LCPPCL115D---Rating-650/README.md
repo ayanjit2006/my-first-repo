@@ -4,24 +4,28 @@
 
 ## Problem
 
-### Odd numbers
+### Print powers of 2
 
 Listen
 
 ### Task
 
-Write a program to print odd numbers between $10$ to $20$ on separate lines:
+You have to print powers of $2$ from $2$ to $128$ in separate lines using a while loop:
 
-- Think of where the loop should start from, declare a variable a and initialise it to that value.
-- Use the while syntax to create a loop, Think of what condition would stop the loop when the iterator reaches its end. Think of how to adjust the value of the iterator within each iteration. Would it be incremented or decremented? By what value should it be incremented or decremented?
-#### Expected output:
+- When using a loop you have to think about three things initialization, condition and update statement.
+- So think about what we initialize the variable with? i.e., Where does the sequence start form?
+- Think about what the condition will be? i.e., Till where is the sequence going?
+- Also think about how the variable will be updating after every iteration. How the terms in the sequence are changing?
+### Expected Output
 
 ```
-11
-13
-15
-17
-19
+2
+4
+8
+16
+32
+64
+128
 
 ```
 
@@ -30,14 +34,15 @@ Write a program to print odd numbers between $10$ to $20$ on separate lines:
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T05:57:14.587Z  
+**Submitted:** 2026-12-13T05:57:25.191Z  
 
 ```py
-a = 11
+n = 128
+i = 2
 
-while a<20:
-    print(a)
-    a = a + 2
+while i <= n:
+    print(i)
+    i = i*2
 ```
 
 ---
