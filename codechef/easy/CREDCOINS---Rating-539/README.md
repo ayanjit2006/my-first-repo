@@ -53,29 +53,14 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T02:03:23.770Z  
+**Submitted:** 2026-12-13T02:09:22.147Z  
 
 ```c_cpp
-#include <iostream>
-using namespace std;
-
-void solve() {
-    int x, y;
-    cin >> x >> y;
-    // Total coins earned = x * y
-    // Each bag costs 100 coins, so max bags = (x * y) / 100
-    cout << (x * y) / 100 << "\n";
-}
-
 int main() {
-    // Fast I/O
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
-    
-    int t;
-    cin >> t;
-    while (t--) {
-        solve();
+    int t; cin >> t;
+    while(t--) {
+        int x, y; cin >> x >> y;
+        cout << (x * y) / 100 << "\n";
     }
     return 0;
 }
