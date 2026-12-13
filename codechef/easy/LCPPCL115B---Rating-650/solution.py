@@ -1,5 +1,5 @@
-a = 10
+i = 5
 
-while a >=0:
-    print(a)
-    a = a - 1
+while i <= 20:
+    print(i)
+    i = i+1
