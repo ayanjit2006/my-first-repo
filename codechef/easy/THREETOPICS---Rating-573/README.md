@@ -65,7 +65,7 @@ Chef had prepared the topics: $4, 6, 8$. Chef gets to speak on the topic: $5$. S
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T11:25:08.875Z  
+**Submitted:** 2026-12-13T11:27:00.494Z  
 
 ```c_cpp
 #include <iostream>
