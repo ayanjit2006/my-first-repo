@@ -4,40 +4,21 @@
 
 ## Problem
 
-### Odd numbers
-
-Listen
-
-### Task
-
-Write a program to print odd numbers between $10$ to $20$ on separate lines:
-
-- Think of where the loop should start from, declare a variable a and initialise it to that value.
-- Use the while syntax to create a loop, Think of what condition would stop the loop when the iterator reaches its end. Think of how to adjust the value of the iterator within each iteration. Would it be incremented or decremented? By what value should it be incremented or decremented?
-#### Expected output:
-
-```
-11
-13
-15
-17
-19
-
-```
+_Description not available._
 
 ## Solution
 
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T05:57:10.409Z  
+**Submitted:** 2026-12-13T05:57:00.480Z  
 
 ```py
-a = 11
+a = 10
 
-while a<20:
+while a >=0:
     print(a)
-    a = a + 2
+    a = a - 1
 ```
 
 ---
