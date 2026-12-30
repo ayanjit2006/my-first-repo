@@ -14,8 +14,7 @@ Let's discuss `Nested` loops.
 
 Nested loops are a powerful programming construct where one loop is placed inside another loop.
 
-Let us understand this through an example - by printing a `Right Triangle`.
-Suppose you want to print a right triangle of height `n`, where `n` is the number of rows.
+Let us understand this through an example - by printing a `Right Triangle`. Suppose you want to print a right triangle of height `n`, where `n` is the number of rows.
 
 Review the code in the IDE and click on 'Submit' to see the result.
 
@@ -26,39 +25,34 @@ In this example:
 ### Sample 1:
 Input
 Output
-
 ```
 4
 ```
-
 ```
 *
  ** 
- **  *
- **   ** 
+ ** *
+ ** ** 
 ```
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** Python  
+**Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-11-19T03:22:37.147Z  
+**Submitted:** 2026-12-30T11:03:05.241Z  
 
-```c_cpp
-#include <bits/stdc++.h>
-using namespace std;
+```py
+n = int(input())
 
-int main() {
-    int n;
-    cin >> n;
-    for (int i = 0; i < n; i++) {
-        for (int j = 0; j <= i; j++) {
-            cout << "* ";
-        }
-        cout << endl;
-    }
-}
+i = 1
+while i<=n:
+    j = 1
+    while j<=i:
+        print("*", end=' ')
+        j = j+1
+    print()
+    i = i+1
 ```
 
 ---
